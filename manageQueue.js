@@ -1,6 +1,6 @@
-const playdl = require("play-dl");
-const { createAudioResource } = require("@discordjs/voice");
-const { queue } = require("./index");
+import playdl from "play-dl";
+import { createAudioResource } from "@discordjs/voice";
+import { queue } from "./index.js";
 
 const play = async (guildId) => {
   const url = queue[guildId].playlist[0].url;

@@ -1,13 +1,14 @@
-const { SlashCommandBuilder } = require("discord.js");
-const {
+import { SlashCommandBuilder } from "discord.js";
+import {
   joinVoiceChannel,
   createAudioPlayer,
   AudioPlayerStatus,
-} = require("@discordjs/voice");
-const { parse } = require("iso8601-duration");
-const { google } = require("googleapis");
-const { play, getNextResource } = require("../manageQueue");
-require("dotenv").config();
+} from "@discordjs/voice";
+import { parse } from "iso8601-duration";
+import { google } from "googleapis";
+import { play, getNextResource } from "../manageQueue.js";
+import dotenv from "dotenv";
+dotenv.config();
 
 const youtube = google.youtube({
   version: "v3",

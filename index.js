@@ -26,13 +26,15 @@
 // 5. 시크릿키(토큰)을 통해 봇 로그인 실행
 // client.login(token);
 
-const { Client, Collection, GatewayIntentBits, Routes } = require("discord.js");
-const { REST } = require("@discordjs/rest");
-const fs = require("fs");
-const path = require("path");
+import { Client, Collection, GatewayIntentBits, Routes } from "discord.js";
+import { REST } from "@discordjs/rest";
+import fs from "fs";
+import path from "path";
+import dotenv from "dotenv";
+dotenv.config();
+
 const queue = new Map();
 const log = new Map();
-require("dotenv").config();
 
 const token = process.env.DISCORD_TOKEN;
 const clientId = process.env.CLIENT_ID;
